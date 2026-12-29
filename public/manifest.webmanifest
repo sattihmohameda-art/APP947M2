@@ -1,0 +1,25 @@
+{
+  "name": "Mytyds Gestion Budget",
+  "short_name": "MyTyds Budget",
+  "description": "Gestion de budget, planning, évolution, notes, CV et coffre privé 100 % local.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
